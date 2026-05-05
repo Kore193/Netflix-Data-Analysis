@@ -33,12 +33,7 @@ This project explores Netflix’s content dataset to uncover trends, patterns, a
 
 ## 📁 Dataset
 Netflix Titles Dataset (Kaggle)
-
----
-
-## 📸 Visualizations
-![Movies vs TV](images/movies_vs_tv.png)
-
+Dataset Link -- https://www.kaggle.com/datasets/shivamb/netflix-shows
 
 ---
 
@@ -49,4 +44,4 @@ Netflix operates as a global content platform focused on variety, accessibility,
 ---
 
 ## 🔗 Connect with Me
-(Add your LinkedIn link)
+--> https://www.linkedin.com/in/sushant-kore/
